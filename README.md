@@ -1,6 +1,6 @@
 # The Last Harvest
 
-A four-minute farm expansion demo for the KSU AI Club Hackathon. Grow crops, sell them, purchase land and windmills, and open a bakery. The timer limits presentation length; there is no ferry story, sales quota, or win/loss threshold.
+A four-minute farm expansion demo for the KSU AI Club Hackathon, IEEE Game Track. Grow crops, sell them, purchase land and windmills, and open a bakery. The timer exists only to limit presentation length; there is no sales quota or win/loss threshold.
 
 ## Run
 
@@ -14,7 +14,7 @@ Caren is the ghost of the former farmer, who died in a hurricane. Her original S
 
 **Optional live AI:** copy `.env.example` to `.env.local`, replace its placeholder with your own OpenAI API key, and run `python3 launch.py` again. The default model is GPT-6 Luna (`gpt-6-luna`). Set `OPENAI_MODEL` server-side to change it; a replacement must support the request options in `server/advice.py`. A working OpenAI API account with credits is needed. Never commit `.env.local`, put a key in browser code, or share a personal key with teammates. Each teammate can use their own project key. The local server only serves the `dist` folder and binds to `127.0.0.1`.
 
-Caren reads a limited game-state snapshot: crops, soil, weather, coins, seeds, inventory, shelters and progress. She does not take screenshots or read personal data. Requests go to the local/hosted server and then OpenAI; the browser never receives the key. API requests use `store: false`. AI replies are labeled **AI dialogue · GPT-6 Luna**; predefined dialogue is labeled **Built-in tip** or **Farm alert · built-in**. AI can still make mistakes; it cannot alter the farm or issue actions.
+Caren reads a limited game-state snapshot: crops, soil, weather, coins, seeds, inventory, shelters and progress. She does not take screenshots or read personal data. Requests go to the local/hosted server and then OpenAI; the browser never receives the key. API requests use `store: false`. AI replies are labeled **AI dialogue · GPT-6 Luna**; predefined dialogue is labeled **Built-in tip** or **Farm alert · built-in**. AI can still make mistakes or be delayed; it cannot alter the farm or issue actions.
 
 Crows, hurricane warnings, dry soil and flooding produce immediate built-in alerts without waiting for a model. Ordinary tips and jokes may be rewritten by AI. The game discards late replies when a newer warning arrives, the player dismisses the bubble, the game pauses or restarts, or the relevant tip changes. Settings can turn off ordinary automatic tips and jokes while keeping urgent alerts.
 
