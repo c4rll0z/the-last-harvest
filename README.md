@@ -102,3 +102,20 @@ The full-window scene is built from individual code-drawn objects, using the ref
 Run `node tests.mjs`, `node hardware-tests.mjs`, `node viewport-tests.mjs`, `node firmware-tests.mjs`, and `node browser-hardware-tests.mjs`. These cover transactions and double-purchase guards, seed consumption/returns, safety-net refill, crop inventory and selective selling, quests, bakery dependencies/production, storm and crow behavior, pause/finish guards, a full four-minute expansion route, both USB protocols, calibration, and scene coordinate mapping at five window sizes.
 
 Ghost checks: `node ghost-tests.mjs`, `node ghost-ui-tests.mjs`, and `python3 -m unittest server.test_advice`. Hosted build: `node scripts/build-hosted.mjs`.
+
+## In Game Pictures
+
+<img width="1800" height="1131" alt="Screenshot 2026-12-02 at 5 28 42 PM" src="https://github.com/user-attachments/assets/5e223772-d325-4b29-b44f-2fb6eb2a5732" />
+
+<img width="1800" height="1131" alt="Screenshot 2026-12-02 at 5 20 16 PM" src="https://github.com/user-attachments/assets/c46e6ef6-f547-4d68-bde2-21acf72999ac" />
+
+<img width="1800" height="1131" alt="Screenshot 2026-12-02 at 5 22 36 PM" src="https://github.com/user-attachments/assets/44acb7a0-8635-4735-9af8-2f7b0880990f" />
+
+<img width="1800" height="1131" alt="Screenshot 2026-12-02 at 5 23 25 PM" src="https://github.com/user-attachments/assets/80f3d51b-10b0-4be3-becb-edd5ed6aebb8" />
+
+<img width="1800" height="1131" alt="Screenshot 2026-12-02 at 5 23 33 PM" src="https://github.com/user-attachments/assets/a966e902-cd8f-427d-bb3b-095deb3bf2fe" />
+
+
+
+
+
